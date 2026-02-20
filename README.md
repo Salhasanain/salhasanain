@@ -1,16 +1,47 @@
-## Hi there 👋
+# Salah Hasanain
 
-<!--
-**Salhasanain/salhasanain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI founder building autonomous software.
 
-Here are some ideas to get you started:
+Currently building **Repixa** — an AI-powered live demo representative for B2B SaaS that runs real product demos, answers questions in real time, and reduces founder-led sales load.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Current Focus
+- Autonomous AI agents
+- Browser automation & UI reasoning
+- Voice AI systems
+- Memory + RAG architectures
+- AI-native SaaS infrastructure
+
+---
+
+## Tech Stack
+Python • FastAPI • Playwright • Redis • Postgres  
+LLM Agents • ElevenLabs • AWS • WebRTC
+
+---
+
+## Projects (Work in Progress)
+
+### Repixa
+Autonomous AI demo representative that navigates real SaaS products and runs interactive demos without human involvement.
+
+### LLM Judge Lab
+Multi-LLM debate framework designed to reduce hallucinations through cross-model reasoning and evaluation.
+
+
+---
+
+## What I'm Exploring
+- Agent orchestration patterns
+- Real-time voice interaction
+- Autonomous UI control
+- Cost-efficient AI infrastructure
+- Founder-led AI SaaS growth
+
+---
+
+## Connect
+LinkedIn: https://www.linkedin.com/in/sal-hasanain-06b687236/
+Website: https://salhasanain.com 
+Repixa: https://repixa.io
